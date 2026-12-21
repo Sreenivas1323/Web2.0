@@ -1,5 +1,6 @@
 import "./globals.css";
 
+import { Analytics } from "@vercel/analytics/next";
 import CommandPalette from "../src/components/CommandPalette";
 import SiteFooter from "../src/components/SiteFooter";
 import SiteHeader from "../src/components/SiteHeader";
@@ -76,6 +77,7 @@ export default function RootLayout({ children }) {
         <main className="mx-auto max-w-[1080px] px-4">{children}</main>
         <SiteFooter />
         <CommandPalette />
+        <Analytics />
       </body>
     </html>
   );
